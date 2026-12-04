@@ -9,8 +9,8 @@
 	"keywords": [],
 	"author": "",
 	"license": "ISC",
-	"packageManager": "pnpm@12.21.0",
+	"packageManager": "pnpm@12.26.0",
 	"dependencies": {
-		"zenn-cli": "^0.5.15"
+		"zenn-cli": "^0.5.18"
 	}
 }
